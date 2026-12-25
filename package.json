@@ -28,7 +28,7 @@
     "@biomejs/biome": "^2.6.12",
     "@cypress/code-coverage": "^4.1.4",
     "@vitejs/plugin-react-swc": "^4.3.3",
-    "cypress": "^16.6.0",
+    "cypress": "^16.7.0",
     "esbuild": "^0.28.2",
     "nyc": "^18.0.0",
     "@types/node": "26.6.12",
